@@ -2,7 +2,7 @@
   "mcpServers": {
     "ephermal": {
       "command": "npx",
-      "args": ["-y", "https://staging.ephermal.net/downloads/ephermal-mcp-0.2.1.tgz"]
+      "args": ["-y", "https://staging.ephermal.net/downloads/ephermal-mcp-0.3.0.tgz"]
     }
   }
 }

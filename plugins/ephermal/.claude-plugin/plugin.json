@@ -1,6 +1,6 @@
 {
   "name": "ephermal",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Connect Claude Code to your own servers through Ephermal: end-to-end encrypted, approved by you, no SSH keys, no open ports.",
   "author": { "name": "Layer2 Networks", "url": "https://ephermal.net" },
   "homepage": "https://ephermal.net",
