@@ -1,0 +1,16 @@
+{
+  "name": "ephermal",
+  "owner": { "name": "Layer2 Networks", "url": "https://ephermal.net" },
+  "metadata": { "description": "Ephermal: private, approved AI agent access to your own servers." },
+  "plugins": [
+    {
+      "name": "ephermal",
+      "source": "./plugins/ephermal",
+      "description": "Connect Claude Code to your own servers through Ephermal: end-to-end encrypted, approved by you, no SSH keys, no open ports.",
+      "version": "0.1.0",
+      "homepage": "https://ephermal.net",
+      "category": "infrastructure",
+      "keywords": ["ssh", "servers", "mcp", "zero-trust", "devops"]
+    }
+  ]
+}

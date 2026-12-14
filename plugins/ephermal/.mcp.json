@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ephermal": {
+      "command": "npx",
+      "args": ["-y", "ephermal-mcp@latest"]
+    }
+  }
+}
