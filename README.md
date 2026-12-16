@@ -31,7 +31,9 @@ https://staging.ephermal.net/mcp
 By default Ephermal signs each approved session for you. If you want every session signed by a key that stays on your own computer instead, use the local MCP server rather than this plugin:
 
 ```
-claude mcp add ephermal -s user -- npx -y https://staging.ephermal.net/downloads/ephermal-mcp-0.5.0.tgz
+claude mcp add ephermal -s user -- npx -y https://staging.ephermal.net/downloads/ephermal-mcp-0.6.0.tgz
 ```
+
+Ask it to sign in to Ephermal, then (within 15 minutes) to list your servers: it creates your key on this computer (and a recovery key to keep offline) and moves your account's approvals to it. Then turn on **Settings → Who approves sessions → Use only my own key**, and list your servers once more: your servers then refuse anything Ephermal signs.
 
 Ephermal is in its staging preview at https://staging.ephermal.net.
