@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "ephermal": {
-      "command": "npx",
-      "args": ["-y", "https://staging.ephermal.net/downloads/ephermal-mcp-0.5.0.tgz"]
+      "type": "http",
+      "url": "https://staging.ephermal.net/mcp"
     }
   }
 }

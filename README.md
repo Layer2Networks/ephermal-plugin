@@ -11,16 +11,27 @@ In Claude Code:
 /plugin install ephermal@ephermal
 ```
 
-Then ask Claude to **sign in to Ephermal**. It shows a link and a code. Open the link, log in, type the code and click **Connect**. Then try *"list my Ephermal servers"*.
+Then type `/mcp`, choose **ephermal** and **Authenticate**. Your browser opens Ephermal: log in, choose what Claude may do on your servers (ask you each time, read-only commands, or anything), and click **Allow**. That is all: no code to type, nothing installed on your computer, and you stay connected. Try *"list my Ephermal servers"* or *"run uptime on web-01"*.
 
-You can see and disconnect connected agents at any time in Ephermal under **Settings → AI agents**.
+Each connected agent is listed separately in Ephermal under **Settings → AI agents**, where you can change its rule or disconnect it at any time.
 
 ## Other AI agents
 
-The plugin runs the [`ephermal-mcp`](https://www.npmjs.com/package/ephermal-mcp) MCP server, which you can also add directly:
+Ephermal is a standard remote MCP server with sign-in. Add this address to your agent and authenticate when it asks:
 
-- **Claude Code:** `claude mcp add ephermal -s user -- npx -y ephermal-mcp`
-- **Codex:** `codex mcp add ephermal -- npx -y ephermal-mcp`
-- **Grok, Cursor and others:** `{ "mcpServers": { "ephermal": { "command": "npx", "args": ["-y", "ephermal-mcp"] } } }`
+```
+https://staging.ephermal.net/mcp
+```
+
+- **Claude Code without the plugin:** `claude mcp add --transport http ephermal https://staging.ephermal.net/mcp`
+- **Codex, Grok, Cursor and others:** add it as a remote (HTTP) MCP server in the agent's MCP settings.
+
+## Only your own key
+
+By default Ephermal signs each approved session for you. If you want every session signed by a key that stays on your own computer instead, use the local MCP server rather than this plugin:
+
+```
+claude mcp add ephermal -s user -- npx -y https://staging.ephermal.net/downloads/ephermal-mcp-0.5.0.tgz
+```
 
 Ephermal is in its staging preview at https://staging.ephermal.net.
