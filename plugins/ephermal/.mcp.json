@@ -2,7 +2,7 @@
   "mcpServers": {
     "ephermal": {
       "type": "http",
-      "url": "https://staging.ephermal.net/mcp"
+      "url": "https://app.ephermal.net/mcp"
     }
   }
 }
